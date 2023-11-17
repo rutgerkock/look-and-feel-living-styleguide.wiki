@@ -11,4 +11,7 @@ Vervolgens hebben we met eigen stijlen webpagina's gemaakt in gezamelijke reposi
 De pagina functioneert zoals we hadden bedacht.
 
 # Integreren
-De pagina staat live op github pages.
+De pagina staat live op GitHub pages.
+
+# Feedback
+Werken aan reponsive layout. 
