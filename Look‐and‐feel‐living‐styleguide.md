@@ -345,6 +345,8 @@ Dit is de stijl die wordt gebruikt voor de navigation bar van de website.
   }
 }
 ```
+
+
 ## Componenten
 Spatwater maakt alleen gebruik van een accordion.
  
@@ -428,7 +430,7 @@ Dit is de stijl voor de aangepaste scrollbar
 ::-webkit-scrollbar-thumb:hover {
   background-color: var(--text-color-light);
 }
-
+```
 # Bouwen
 Vervolgens hebben we met eigen stijlen webpagina's gemaakt in gezamelijke repository. Vervolgens heeft Mohammed van de stijlen een eigen stijl gemaakt voor de volledige website. En heeft iedereen nog wat dingen toegevoegd die relevant waren voor de styleguide.
 
