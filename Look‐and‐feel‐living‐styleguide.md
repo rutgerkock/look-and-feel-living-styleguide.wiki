@@ -6,9 +6,7 @@ https://miro.com/app/board/uXjVNPz6y5s=/
 
 # Ontwerpen
 Na het maken van een snelle taakverdeling hebben we allemaal ons eigen stuk bedacht. De gerelateerde elementen verzamelend, om in een pagina te stoppen.
-
-# Ontwerpen
-Spatwater maakt gebruik van variabelen die ze opslaan in de root
+Spatwater maakt gebruik van variabelen die ze opslaan in de root. Tristan had dde taakverdeling gemaakt. Hier heb ik het beeldgebruik aangepakt, Mohammedd heeft de kleuren gedaan, Yassir de typografie en Tristan de knoppen en componenten. 
  
 ## Colors
 Dit zijn de kleuren die worden gebruikt over de gehele website van Spatwater.
@@ -444,3 +442,5 @@ De pagina staat live op GitHub pages.
 Werken aan reponsive layout. 
 
 Laat kleuren meer zien, laat bijvoorbeeld zien wat wel en niet gecombineerd mag worden, laat het contrast zien het voorbeelden. Zelfde geld voor typografie, laat het juiste font zien, de dikte, het formaat. Laat bijvoorbeeld bij afbeeldingen zien voor hoever iemand dingen mag doen, denk aan vormen van afbeeldingen, bij artikelen uitleggen hoe de titels opgebouwd zien, welke vorm de afbeeldingen hebben enz. Het idee is dat iemand een website kan maken in dezelfde stijl zonder met jou in overleg te gaan. Probeer naast de code meer uit te leggen.
+
+Je evidence description is uitgebreid, als ik dan kijk in je wiki is die ook uitgebreid. Wel mis ik hoe je jullie afspraken hebben gemaakt en wie verantwoordelijk was voor welk deel van jullie style guide. Als je dat nog toevoegt is het veel beter.
